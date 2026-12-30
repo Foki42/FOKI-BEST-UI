@@ -288,3 +288,5 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 **FOKI BEST UI** · Created by [Foki42](https://github.com/Foki42)
+
+**DISCROD** · [FokiCheats](https://discord.gg/5mCqUtfxfS)
