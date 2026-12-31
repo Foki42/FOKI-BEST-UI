@@ -1,6 +1,6 @@
-# FOKI BEST UI
+# BestUI
 
-A Liquid Glass-inspired Roblox UI library by **Foki42**. Build custom interfaces with tabs, sections, controls, player actions, notifications, themes, and saved configurations.
+A modern Roblox UI library by **Foki42**. Build custom interfaces with tabs, sections, controls, player actions, notifications, themes, and saved configurations.
 
 ## Installation
 
@@ -12,14 +12,14 @@ loadstring(game:HttpGet(
 ))()
 ```
 
-The library exposes the same instance as `LiquidGlass` and `FokiUI`.
+The library exposes the main instance as `BestUI` (with `FokiUI` as an additional alias).
 
 > This loader requires an environment that supports `loadstring`, HTTP requests, and the Roblox APIs used by the library. Configs and session saving additionally require executor file APIs.
 
 ## Quick start
 
 ```lua
-local UI = LiquidGlass
+local UI = BestUI
 
 local Window = UI:CreateWindow({
     Title = "My Script",
@@ -195,7 +195,7 @@ Config and session files are stored in the `FokiUI` folder. File-backed features
 
 ```lua
 UI:Notify({
-    Title = "Foki UI",
+    Title = "BestUI",
     Content = "Loaded successfully!",
     Duration = 4,
 })
@@ -269,9 +269,9 @@ The library also provides `UI:BindToUnload(callback)` so custom scripts can rest
 ## Repository layout
 
 ```text
-FOKI-BEST-UI/
+BestUI/
 ├── src/
-│   └── BEST_UI_Library.lua
+│   └── BestUI.lua
 ├── examples/
 │   ├── basic.lua
 │   ├── visuals.lua
@@ -287,6 +287,6 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-**FOKI BEST UI** · Created by [Foki42](https://github.com/Foki42)
+**BestUI** · Created by [Foki42](https://github.com/Foki42)
 
 **DISCROD** · [FokiCheats](https://discord.gg/5mCqUtfxfS)
