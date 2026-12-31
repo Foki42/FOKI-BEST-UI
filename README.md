@@ -12,7 +12,7 @@ loadstring(game:HttpGet(
 ))()
 ```
 
-The library exposes the main instance as `BestUI` (with `FokiUI` as an additional alias).
+The library exposes the main instance globally as `BestUI`. `FokiUI` is also available as an alias.
 
 > This loader requires an environment that supports `loadstring`, HTTP requests, and the Roblox APIs used by the library. Configs and session saving additionally require executor file APIs.
 
