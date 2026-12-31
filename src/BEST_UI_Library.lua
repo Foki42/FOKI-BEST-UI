@@ -3,7 +3,7 @@
 --
 -- Как добавить свои функции (скрипт запускается ПОСЛЕ библиотеки):
 --
---   local UI      = LiquidGlass
+--   local UI      = BestUI
 --   local Window  = UI:CreateWindow({Title = "My Script"})
 --   local Tab     = Window:AddTab({Title = "Main", Icon = "eye"})
 --   local Section = Tab:AddSection("Section")
@@ -2430,7 +2430,6 @@ local function createFeatureColorPicker(picker, row, initialColor, callback)
 		tween(row, quick, {Size = UDim2.new(1, 0, 0, 200)})
 		panel.BackgroundTransparency = 1
 		panel.Visible = true
-		tween(panel, quick, {BackgroundTransparency = .92})
 	end
 
 	picker.show(initialColor, callback)
@@ -6132,10 +6131,10 @@ local function globalEnvironments()
 	return list
 end
 
-local GLOBAL_NAMES = {"LiquidGlass", "FokiUI"}
+local GLOBAL_NAMES = {"BestUI", "FokiUI"}
 
 for _, env in ipairs(globalEnvironments()) do
-	local previous = rawget(env, "LiquidGlass")
+	local previous = rawget(env, "BestUI")
 	if type(previous) == "table" and previous ~= Library and type(previous.Unload) == "function" then
 		pcall(previous.Unload, previous)
 	end
